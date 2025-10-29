@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Us - AVIGHNA OCEAN SDN BHD</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+  <header>
+    <div class="heading">AVIGHNA OCEAN SDN BHD</div>
+    <nav>
+      <ul>
+        <li class="menu">
+          <a href="#"><i class="fas fa-bars"></i></a>
+          <ul class="dropdown-content">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </li>
+        <li><a href="#" onclick="showCart()"><i class="fas fa-shopping-cart"></i> (<span id="cart-count">0</span>)</a></li>
+        <li><a href="login.html"><i class="fas fa-user"></i></a></li>
+        <li><a href="register.html"><i class="fas fa-user-plus"></i></a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="contact-info">
+    <h1>Contact Us</h1>
+    <div class="info-box">
+      <p><i class="fas fa-map-marker-alt"></i> A-G-11, Jalan SP 5/1, Taman Serdang Perdana, Seksyen 5, 43300 Seri Kembangan, Selangor Darul Ehsan</p>
+      <p><i class="fas fa-envelope"></i> <a href="mailto:avighnaoceans@gmail.com">avighnaoceans@gmail.com</a></p>
+      <p><i class="fas fa-phone"></i> <a href="tel:0169762956">016-976-2956</a></p>
+      <p><i class="fas fa-clock"></i> Office Hours: 8:00 AM – 10:00 PM (Monday – Sunday)</p>
+    </div>
+
+    <div class="map">
+      <iframe 
+        src="https://www.google.com/maps?q=A-G-11+Jalan+SP+5/1+Taman+Serdang+Perdana+Seksyen+5+43300+Seri+Kembangan+Selangor&output=embed" 
+        width="100%" 
+        height="300" 
+        frameborder="0" 
+        allowfullscreen>
+      </iframe>
+    </div>
+  </section>
+
+  <section class="contact-form">
+    <h2>Send Us a Message</h2>
+    <form action="#" method="POST">
+      <input type="text" name="name" placeholder="Your Name" required>
+      <input type="email" name="email" placeholder="Your Email" required>
+      <input type="text" name="phone" placeholder="Your Phone Number" required>
+      <textarea name="message" placeholder="Your Message" required></textarea>
+      <button type="submit"><i class="fas fa-paper-plane"></i> Send Message</button>
+    </form>
+  </section>
+
+  <footer>
+    <div class="footer-contact">
+      <p><i class="fas fa-map-marker-alt"></i> A-G-11, Jalan SP 5/1, Taman Serdang Perdana, 43300 Seri Kembangan</p>
+      <p><i class="fas fa-envelope"></i> <a href="mailto:avighnaoceans@gmail.com">avighnaoceans@gmail.com</a></p>
+      <p><i class="fas fa-phone"></i> <a href="tel:0169762956">016-976-2956</a></p>
+      <p><i class="fas fa-clock"></i> Open Daily: 8:00 AM – 10:00 PM</p>
+      <p><i class="fab fa-whatsapp"></i> <a href="https://wa.me/60169762956">Chat on WhatsApp</a></p>
+    </div>
+    <p><a href="#">Privacy Policy</a> | &copy; 2025 AVIGHNA OCEAN SDN BHD. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

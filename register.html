@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Register - AVIGHNA OCEAN SDN BHD</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+  <header>
+    <div class="heading">AVIGHNA OCEAN SDN BHD</div>
+    <nav>
+      <ul>
+        <li class="menu">
+          <a href="#"><i class="fas fa-bars"></i></a>
+          <ul class="dropdown-content">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </li>
+        <li><a href="cart.html"><i class="fas fa-shopping-cart"></i></a></li>
+        <li><a href="login.html"><i class="fas fa-user"></i></a></li>
+        <li><a href="register.html"><i class="fas fa-user-plus"></i></a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="form-container">
+    <h2>Register</h2>
+    <form onsubmit="handleRegister(event)">
+      <input type="text" placeholder="Enter your name" required>
+      <input type="email" placeholder="Enter your email" required>
+      <input type="text" placeholder="Choose a username" required>
+      <input type="password" placeholder="Create a password" required>
+      <button type="submit">Register</button>
+    </form>
+    <p>Already have an account? <a href="login.html">Login here</a></p>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 AVIGHNA OCEAN SDN BHD. All rights reserved.</p>
+  </footer>
+
+  <script>
+    function handleRegister(event) {
+      event.preventDefault();
+      alert('Registration functionality not connected to backend yet.');
+    }
+  </script>
+</body>
+</html>

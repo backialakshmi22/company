@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>AVIGHNA OCEAN SDN BHD - Home</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+  <header>
+    <div class="heading">AVIGHNA OCEAN SDN BHD</div>
+    <nav>
+      <ul>
+        <li class="menu">
+          <a href="#"><i class="fas fa-bars"></i></a>
+          <ul class="dropdown-content">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </li>
+        <li><a href="#" onclick="showCart()"><i class="fas fa-shopping-cart"></i> (<span id="cart-count">0</span>)</a></li>
+        <li><a href="login.html"><i class="fas fa-user"></i></a></li>
+        <li><a href="register.html"><i class="fas fa-user-plus"></i></a></li>
+      </ul>
+    </nav>
+    <div class="search-bar">
+      <input type="text" placeholder="Search products..." />
+      <button><i class="fas fa-search"></i></button>
+    </div>
+  </header>
+<div id="slider">
+  <img id="slideImage" src="images/image1.jpg" alt="Slider">
+</div>
+  <section class="hero">
+    <h1>Pure and Clean Drinking water</h1>
+    <p>Water is essential for life — we ensure you receive it fresh and fast.</p>
+    <button onclick="location.href='services.html'">View Products</button>
+  </section>
+
+
+  <section class="uses">
+    <h2>Why Water Matters</h2>
+    <p>Water is not just a drink — it’s life. It plays a vital role in maintaining body temperature, transporting nutrients, and supporting vital organs. At HydroFresh, we provide only the most purified and safe drinking water, processed with the latest filtration technologies.</p>
+    <img src="images/family_drinking.jpg" alt="Family drinking water" class="info-img" />
+  </section>
+
+  <section class="features">
+    <div class="feature">
+      <h3>24/7 Delivery</h3>
+      <p>Anytime, anywhere in your city with both home and office delivery options.</p>
+    </div>
+    <div class="feature">
+      <h3>Trusted Brands</h3>
+      <p>We deliver purified drinking water from top brands like Vertex, Bisleri, and Jantzen.</p>
+    </div>
+    <div class="feature">
+      <h3>Multiple Bottle Types</h3>
+      <p>All types of water cans available - 500ML, 1/2L, 10L,20L at affordable prices.</p>
+    </div>
+  </section>
+
+  <section class="products" id="products">
+    <h2>Popular Products</h2>
+    <div class="product-grid">
+      <div class="product">
+        <img src="images/20l_can.jpg" alt="20L Can" />
+        <h4>20L Drinking Water Can</h4>
+        <p>MYR 80 - Home Delivery Available</p>
+        <button onclick="addToCart('20L drinking Water Can', MYR80)">Add to Cart</button>
+      </div>
+      <div class="product">
+        <img src="images/10l_can.jpg" alt="10L Can" />
+        <h4>10L Drinking water Can</h4>
+        <p>MYR 60 - Free Delivery</p>
+        <button onclick="addToCart('10L Can', MYR60)">Add to Cart</button>
+      </div>
+      <div class="product">
+        <img src="images/1/2l_can.jpg" alt="1/2L Bottle" />
+        <h4>1/2L Bottle</h4>
+        <p>MYR 20 - Perfect for travel</p>
+        <button onclick="addToCart('1/2L Bottle', MYR20)">Add to Cart</button>
+      </div>
+      <div class="product">
+        <img src="images/500ml_bottle.jpg" alt="500ml Bottle" />
+        <h4>500mlL Bottle</h4>
+        <p>MYR 10 - Pure drinking water</p>
+        <button onclick="addToCart('500mL Bottle', MYR10)">Add to Cart</button>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer-contact">
+      <p>Contact us: <a href="mailto:avighnaoceans@gmail.com">avighnaoceans@gmail.com</a></p>
+      <p><i class="fab fa-whatsapp"></i> <a href="tel:0169762956">Chat on WhatsApp</a></p>
+    </div>
+    <p>&copy; 2025 AVIGHNA OCEAN SDN BHD. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
